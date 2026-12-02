@@ -1,0 +1,34 @@
+JOB DESCRIPTION
+
+Position: Senior QA Automation Engineer
+
+Experience: 4-7 Years
+
+Required Skills:
+
+- Strong experience in Manual Testing.
+- Good knowledge of Functional Testing.
+- Experience in Regression Testing.
+- Hands-on experience in Python.
+- Experience in Selenium automation.
+- Knowledge of Playwright automation.
+- Experience in API Testing using Postman.
+- Good SQL and database testing knowledge.
+- Experience with Jenkins and CI/CD.
+- Knowledge of Agile methodology.
+- Experience in Jira defect management.
+
+Responsibilities:
+
+- Develop and execute test cases.
+- Design and maintain automation scripts.
+- Perform functional and regression testing.
+- Validate REST APIs.
+- Identify, report and track defects.
+- Collaborate with developers and business analysts.
+- Participate in Agile ceremonies.
+- Improve test automation coverage.
+
+Education:
+
+Bachelor's degree in Computer Science or related field.

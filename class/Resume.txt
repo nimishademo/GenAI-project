@@ -1,0 +1,52 @@
+RESUME
+
+Name: Rahul Sharma
+
+Professional Summary:
+QA Engineer with 5 years of experience in software testing
+across banking, fintech and e-commerce domains.
+
+Technical Skills:
+- Manual Testing
+- Functional Testing
+- Regression Testing
+- API Testing
+- Python
+- Selenium
+- Playwright
+- SQL
+- Postman
+- Jira
+- Jenkins
+
+Work Experience:
+
+Company: ABC Technologies
+Role: QA Engineer
+Duration: 2021 - Present
+
+Responsibilities:
+- Performed functional and regression testing.
+- Created and executed test cases.
+- Automated web application test scenarios using Selenium.
+- Performed API testing using Postman.
+- Used SQL queries for database validation.
+- Reported and tracked defects using Jira.
+- Worked with developers to resolve defects.
+- Participated in Agile Scrum meetings.
+
+Previous Company: XYZ Solutions
+Role: Junior QA Engineer
+Duration: 2019 - 2021
+
+Responsibilities:
+- Performed manual testing.
+- Prepared test scenarios and test cases.
+- Executed smoke and sanity testing.
+- Participated in defect tracking and reporting.
+
+Education:
+Bachelor of Technology in Computer Science.
+
+Certifications:
+ISTQB Foundation Level.

@@ -1,0 +1,6 @@
+Libraries to be installed
+
+langchain
+langchain_openai
+dotenv
+

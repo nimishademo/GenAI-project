@@ -1,0 +1,16 @@
+Meeting Topic: Payment Application Release
+
+Rahul: We need to complete API testing by Friday.
+
+Priya: I have completed 80% of the test cases.
+I will complete the remaining test cases by Thursday.
+
+Amit: I found three defects in the payment API.
+I will fix these defects by Wednesday.
+
+Rahul: Once the defects are fixed, we will start regression testing on Thursday.
+
+Priya: I will share the final test execution report by Friday.
+
+Rahul: We agreed that the application release will happen next Monday,
+provided all critical defects are closed.
